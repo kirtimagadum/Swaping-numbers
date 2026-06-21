@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swap Two Numbers</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #e6f2ff;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    .container {
+        width: 320px;
+        margin: auto;
+        background-color: white;
+       
+        padding: 20px;
+    }
+
+    h2 {
+        color: #2575fc;
+    }
+
+    input {
+        width: 90%;
+        padding: 8px;
+        margin: 5px 0;
+        border: 1px solid #999;
+    }
+
+    button {
+        background-color: #2575fc;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+        margin-top: 10px;
+        cursor: pointer;
+    }
+
+    #result {
+        margin-top: 15px;
+        color: #333;
+        font-weight: bold;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Swap Two Numbers</h2>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+
+    <button onclick="swapNumbers()">Swap</button>
+
+    <p id="result"></p>
+</div>
+
+<script>
+function swapNumbers() {
+    let a = document.getElementById("num1").value;
+    let b = document.getElementById("num2").value;
+
+    [a, b] = [b, a];
+
+    document.getElementById("result").innerHTML =
+        "After Swapping:<br>" +
+        "First Number = " + a + "<br>" +
+        "Second Number = " + b;
+}
+</script>
+
+</body>
+</html>
